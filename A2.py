@@ -15,7 +15,7 @@ background_image = pygame.transform.scale(
     (SCREEN_WIDTH, SCREEN_HEIGHT))
 
 penguin_image = pygame.transform.scale(
-     pygame.image.load('penguin.png').convert_alpha(),(200, 200))
+     pygame.image.load('hello penguin.png').convert_alpha(),(200, 200))
 penguin_rect = penguin_image.get_rect(center=(SCREEN_WIDTH // 2, SCREEN_HEIGHT // 2 - 30))
 
 
